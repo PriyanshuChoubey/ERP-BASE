@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Coaching Manager App
 
 A professional Expo React Native application for coaching institutes to track student payments, history, and dashboard statistics.
@@ -43,3 +44,7 @@ A professional Expo React Native application for coaching institutes to track st
 
 ## PWA Configuration
 The app is configured in `app.json` with PWA settings. When deployed to a web host (like Vercel, Netlify, or Firebase), it can be "installed" on a phone from the browser.
+=======
+# ERP-BASE
+A payment manager 
+>>>>>>> ea183212bb9c0658bf2bf59da07303ab5731f97a
