@@ -1,10 +1,14 @@
 export interface Student {
     id: string;
     name: string;
-    phone: string;
+    phone: string; // Whatsapp number
     email?: string;
-    course: string;
+    fatherName: string;
+    address?: string;
+    parentsNumber?: string;
+    feeDate: number; // Day of the month (1-31)
     feeAmount: number;
+    course?: string;
     joinDate: string;
     status: 'active' | 'inactive';
 }
